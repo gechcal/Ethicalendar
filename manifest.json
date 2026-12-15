@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "Ethiopian Calendar - Asefa Derebe (00890/17)",
+  "short_name": "EthioCal 00890/17",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "am",
+  "dir": "ltr",
+  "background_color": "#eef2f6",
+  "theme_color": "#14532d",
+  "description": "Ethiopian Calendar with clickable Holidays jumping to Calendar, Ge'ez and 1,2,3 numerals, Amharic/English, Age Calculator, Converter, and Bahire Hasab.",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
